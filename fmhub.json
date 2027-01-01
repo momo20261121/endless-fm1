@@ -5,5 +5,6 @@
   "kinds": ["synth"],
   "image": "docs/card.png",
   "color": "#FF6058",
-  "sounds": "own: pad, piano and drum samples synthesized from sine waves and noise"
+  "sounds": "own: pad, piano and drum samples synthesized from sine waves and noise",
+  "verify": "hub-4f478ae7"
 }
