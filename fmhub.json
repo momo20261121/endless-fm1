@@ -1,0 +1,9 @@
+{
+  "what": "Ambient firmware that generates music as it plays. Choose one of four scenes, shape the music with four knobs, and play along with six keyboard sounds, an arpeggiator and a looper.",
+  "author": "momo20261121",
+  "play": "https://endless-fm1.pages.dev/",
+  "kinds": ["synth"],
+  "image": "docs/card.png",
+  "color": "#FF6058",
+  "sounds": "own: pad, piano and drum samples synthesized from sine waves and noise"
+}
