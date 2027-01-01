@@ -1,6 +1,6 @@
 # Endless
 
-Endless is a generative ambient music firmware for the **M-VAVE FM-1**. The music is created as it plays and keeps evolving, and you can shape it with the knobs or play along on the keys.
+Endless is a generative music firmware for the **M-VAVE FM-1**. The music is created as it plays and keeps evolving, and you can shape it with the knobs or play along on the keys.
 
 ![Endless running on the FM-1](docs/card.png)
 

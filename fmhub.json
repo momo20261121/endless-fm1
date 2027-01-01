@@ -1,5 +1,5 @@
 {
-  "what": "Generative ambient firmware. The music is created as it plays and keeps evolving. Choose one of four scenes, shape the music with four knobs, and play along with six keyboard sounds, an arpeggiator and a looper.",
+  "what": "Generative music firmware. The music is created as it plays and keeps evolving. Choose one of four scenes, shape the music with four knobs, and play along with six keyboard sounds, an arpeggiator and a looper.",
   "author": "momo",
   "play": "https://endless-fm1.pages.dev/",
   "kinds": ["synth"],
